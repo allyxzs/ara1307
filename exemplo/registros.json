@@ -1,0 +1,98 @@
+{
+    "records": [
+        {
+            "checksum": true,
+            "condition": "good",
+            "copies": 3,
+            "format": "TIFF",
+            "id": "HER-001",
+            "metadata": [
+                "title",
+                "creator",
+                "date",
+                "description",
+                "subject",
+                "rights",
+                "provenance",
+                "identifier"
+            ],
+            "title": "Harbour Festival Photographs",
+            "year": 1932
+        },
+        {
+            "checksum": true,
+            "condition": "fair",
+            "copies": 2,
+            "format": "WAV",
+            "id": "HER-002",
+            "metadata": [
+                "title",
+                "creator",
+                "date",
+                "description",
+                "subject",
+                "identifier"
+            ],
+            "title": "Oral History - River Workers",
+            "year": 1978
+        },
+        {
+            "checksum": false,
+            "condition": "poor",
+            "copies": 1,
+            "format": "PDF",
+            "id": "HER-003",
+            "metadata": [
+                "title",
+                "date",
+                "description",
+                "subject",
+                "identifier"
+            ],
+            "title": "Municipal Council Minutes",
+            "year": 1910
+        },
+        {
+            "checksum": false,
+            "condition": "fragile",
+            "copies": 1,
+            "format": "RealMedia",
+            "id": "HER-004",
+            "metadata": [
+                "title",
+                "date",
+                "identifier"
+            ],
+            "title": "Silent Newsreel Reel 12",
+            "year": 1927
+        },
+        {
+            "checksum": false,
+            "condition": "fair",
+            "copies": 1,
+            "format": "JPEG",
+            "id": "HER-005",
+            "metadata": [
+                "title",
+                "date",
+                "subject",
+                "identifier"
+            ],
+            "title": "Harbour Festival Photographs",
+            "year": 1932
+        },
+        {
+            "checksum": false,
+            "condition": "poor",
+            "copies": 0,
+            "format": "DOC",
+            "id": "HER-006",
+            "metadata": [
+                "title",
+                "identifier"
+            ],
+            "title": "Textile Pattern Ledger",
+            "year": 1965
+        }
+    ]
+}
